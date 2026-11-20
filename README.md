@@ -146,19 +146,20 @@ Here's the current status of vendoring for different language ecosystems within 
 
 # Sparse-checkout feature (that Google do)
 
-There's also a use of Git sparse-checkout, implemented in Aether:
+There's also a use of Git sparse-checkout. The tool that does it started in
+this repo (`shared-build-scripts/gcheckout.ae`) and now lives in aeb itself:
 
 ```bash
-# Build the tool once
-ae build shared-build-scripts/gcheckout.ae -o gcheckout
-
 # Initialize sparse checkout
-./gcheckout --init
+aeb gcheckout --init
 
 # Add a module and all its transitive deps
-./gcheckout add javatests/applications/monorepos_rule
+aeb gcheckout add javatests/applications/monorepos_rule
+
+# Back to a full checkout
+aeb gcheckout --reset
 ```
 
-This recursively walks `.build.ae` and `.tests.ae` files, extracting
-`dep()`, `lib()`, `npm_dep()`, and `cargo_dep()` declarations, and adds
-every transitive dependency to the sparse checkout.
+`aeb gcheckout add` walks the dependency graph from that target with the same
+dep extraction the build uses (`dep()` edges, including third-party dep
+files), and adds every module directory it reaches to the sparse checkout.

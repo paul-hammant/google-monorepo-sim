@@ -1,6 +1,6 @@
 import bldr
 
-main() {
+aeb(cap) {
     bldr.build() {
         dep("javatests/applications/directed_graph_build_systems_are_cool/.tests.ae")
         dep("java/applications/directed_graph_build_systems_are_cool/.dist.ae")

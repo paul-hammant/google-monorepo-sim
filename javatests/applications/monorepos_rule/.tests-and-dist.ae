@@ -1,6 +1,6 @@
 import bldr
 
-main() {
+aeb(cap) {
     bldr.build() {
         dep("javatests/applications/monorepos_rule/.tests.ae")
         dep("java/applications/monorepos_rule/.dist.ae")

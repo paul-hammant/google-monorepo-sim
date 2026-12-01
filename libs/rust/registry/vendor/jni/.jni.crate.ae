@@ -11,7 +11,7 @@
 import bldr
 import rust
 
-main() {
+aeb(cap) {
     bldr.build() {
         rust.crate_vendored("jni~../../../libs/rust/registry/vendor/jni")
     }

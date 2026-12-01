@@ -11,7 +11,7 @@
 import bldr
 import dotnet
 
-main() {
+aeb(cap) {
     bldr.build() {
         dotnet.nuget_registry("xunit~2.9.3")
         dotnet.nuget_registry("xunit.runner.visualstudio~3.1.1")

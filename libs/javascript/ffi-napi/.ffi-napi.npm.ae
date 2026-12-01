@@ -11,7 +11,7 @@
 import bldr
 import ts
 
-main() {
+aeb(cap) {
     bldr.build() {
         ts.npm_vendored("libs:javascript/ffi-napi")
     }

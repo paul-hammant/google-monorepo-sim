@@ -9,7 +9,7 @@
 import bldr
 import java
 
-main() {
+aeb(cap) {
     bldr.build() {
         java.jar_vendored("libs/java/hamcrest/hamcrest.jar")
     }

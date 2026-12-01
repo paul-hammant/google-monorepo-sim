@@ -1,0 +1,12 @@
+// The npm packages under libs/javascript/npm_vendored, installed from
+// package.json + package-lock.json into node_modules/ (not committed).
+// The .npm.ae nodes that register them depend on this one.
+
+import bldr
+import javascript
+
+aeb(cap) {
+    bldr.build() {
+        javascript.build()
+    }
+}

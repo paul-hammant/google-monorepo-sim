@@ -9,10 +9,12 @@
 // libs/javascript/npm_vendored/node_modules/ffi-napi-v22/.
 
 import bldr
+import bldr (dep)
 import ts
 
 aeb(cap) {
     bldr.build() {
+        dep("libs/javascript/npm_vendored/.install.ae")
         ts.npm_vendored("libs:javascript/ffi-napi")
     }
 }

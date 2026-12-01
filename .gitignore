@@ -25,3 +25,6 @@ lib/container
 
 # aeb modules
 .aeb/
+
+# installed by libs/javascript/npm_vendored/.install.ae (npm install), not vendored
+libs/javascript/npm_vendored/node_modules/

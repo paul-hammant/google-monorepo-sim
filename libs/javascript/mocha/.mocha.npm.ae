@@ -7,10 +7,12 @@
 // Registers @types/mocha + mocha runner from libs/javascript/npm_vendored.
 
 import bldr
+import bldr (dep)
 import ts
 
 aeb(cap) {
     bldr.build() {
+        dep("libs/javascript/npm_vendored/.install.ae")
         ts.npm_vendored("libs:javascript/mocha")
     }
 }
